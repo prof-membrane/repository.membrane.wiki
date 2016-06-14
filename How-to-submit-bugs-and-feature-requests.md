@@ -10,4 +10,4 @@ Find the appropriate tracker for the add-on.
 | Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
 | ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
 
-Post a detailed error description WITH a kodi.log. I can't help you otherwise and will close the issue.
+Post a detailed error description WITH a kodi.log and tag it properly. I can't help you otherwise and will close the issue.
