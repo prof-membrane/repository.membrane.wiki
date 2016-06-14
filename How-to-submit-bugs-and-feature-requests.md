@@ -1,4 +1,3 @@
-### How to submit bugs and feature requests
 First of all, please don't missuse the tracker with requests like "Can you code this add-on" or "When is the release date". Also make sure that you are using the latest update of Kodi - older versions are not supported.
 
 Find the appropriate tracker for the supported add-on.
