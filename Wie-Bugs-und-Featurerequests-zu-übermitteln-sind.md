@@ -1,0 +1,14 @@
+Bitte missbraucht den Tracker nicht mit Themen wie "Kannst du dieses Add-on machen" oder "Wann ist es fertig". Vergewissert Euch, dass Ihr die aktuelle Ausgabe von Kodi habt - alte Versionen werden nicht unterstützt.
+
+Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
+
+| Add-on name | Tracker |
+| --- | --- |
+| ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek/issues |
+| ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
+| Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
+| Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
+| ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
+| ZDF MyView | https://github.com/prof-membrane/plugin.video.zdfmyview/issues |
+
+Gebt bitte eine detailierte Fehlerbeschreibung mit vollständiger kodi.log. Nehmt außerdem den passenden Tag ("bug", "feature request"). Ich kann euch sonst nicht helfen und werde den Beitrag sperren.
