@@ -5,7 +5,9 @@ Find the appropriate tracker for the add-on.
 
 | Add-on name | Tracker |
 | --- | --- |
+| ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek/issues |
 | Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
+| Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
 | ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
 
 Post a detailed error description WITH a kodi.log. I can't help you otherwise and will close the issue.
