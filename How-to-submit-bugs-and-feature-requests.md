@@ -1,0 +1,11 @@
+### How to submit bugs and feature requests
+First of all, please don't missuse the tracker with requests like "Can you code this add-on" or "When is the releasedate". Also make sure that you are using the latest update of Kodi - older versions are not supported.
+
+Find the appropriate tracker for the add-on.
+
+| Add-on name | Tracker |
+| --- | --- |
+| Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
+| ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
+
+Post a detailed error description WITH a kodi.log. I can't help you otherwise and will close the issue.
