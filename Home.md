@@ -10,5 +10,4 @@ If you want to submit a bug report or a feature request, click here: https://git
 Hallo und Willkommen zu meinem Kodi Repo. Hier gibt es die neusten Versionen meiner Add-ons.
 
 Wenn ihr mein Repo herunterladen wollt, klickt hier: https://github.com/prof-membrane/repository.membrane/raw/master/repository.membrane.zip  
-Ihr habt einen Verbesserungsvorschlag oder einen Bug gefunden: https://github.com/prof-membrane/repository.membrane/wiki/How-to-submit-bugs-and-feature-requests
-
+Ihr habt einen Verbesserungsvorschlag oder einen Bug gefunden: https://github.com/prof-membrane/repository.membrane/wiki/Wie-Bugs-und-Featurerequests-zu-%C3%BCbermitteln-sind
