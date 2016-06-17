@@ -4,7 +4,7 @@ Find the appropriate tracker for the supported add-on.
 
 | Add-on name | Tracker |
 | --- | --- |
-| ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek/issues |
+| ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
 | Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
 | Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
