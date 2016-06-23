@@ -1,4 +1,4 @@
-Bitte missbraucht den Tracker nicht mit Themen wie "Kannst du dieses Add-on machen" oder "Wann ist es fertig". Vergewissert Euch, dass Ihr die aktuelle Ausgabe von Kodi habt - alte Versionen werden nicht unterstützt.
+Bitte missbraucht den Tracker nicht mit Themen wie "Kannst du dieses Add-on machen" oder "Wann ist es fertig". Vergewissert Euch, dass Ihr die aktuelle Ausgabe von Kodi habt - alte Versionen werden nicht unterstützt. Beachtet auch, dass Ihr die aktuelle Version des Add-ons nutzt. Schaut auch in das Wiki der einzelnen Add-ons, um mehr Infos zu bekommen.
 
 Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 
@@ -6,6 +6,7 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 | --- | --- |
 | ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
+| PVR RePlay | https://github.com/prof-membrane/plugin.context.replay/issues |
 | Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
 | Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
 | ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
