@@ -6,6 +6,7 @@ Please choose the appropriate tracker for the supported add-on.
 | --- | --- |
 | ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
+| BR Mediathek | https://github.com/prof-membrane/plugin.video.brmediathek/issues |
 | Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
 | Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
 | WDR Mediathek | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
