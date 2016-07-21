@@ -6,6 +6,7 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 | --- | --- |
 | ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
+| BR Mediathek | https://github.com/prof-membrane/plugin.video.brmediathek/issues |
 | PVR RePlay | https://github.com/prof-membrane/plugin.context.replay/issues |
 | Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
 | Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
