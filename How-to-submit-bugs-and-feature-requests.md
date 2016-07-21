@@ -8,6 +8,7 @@ Please choose the appropriate tracker for the supported add-on.
 | ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
 | Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
 | Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
+| WDR Mediathek | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
 | ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
 | ZDF MyView | https://github.com/prof-membrane/plugin.video.zdfmyview/issues |
 
