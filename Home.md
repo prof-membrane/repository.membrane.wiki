@@ -11,3 +11,8 @@ Hallo und Willkommen zu meinem Kodi Repo. Hier gibt es die neusten Versionen mei
 
 Wenn ihr mein Repo herunterladen wollt, klickt hier: https://github.com/prof-membrane/repository.membrane/raw/master/repository.membrane.zip  
 Ihr habt einen Verbesserungsvorschlag oder einen Bug gefunden: https://github.com/prof-membrane/repository.membrane/wiki/Wie-Bugs-und-Featurerequests-zu-%C3%BCbermitteln-sind
+
+
+
+### For developers
+The add-ons in my Kodi repo might be newer than the versions hosted here. Message me if you want to fork/patch an add-on and I will upload the newest version.
