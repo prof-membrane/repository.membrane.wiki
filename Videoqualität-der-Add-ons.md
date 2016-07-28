@@ -17,8 +17,8 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 | radiobremen.de | 960x540 | 25 | 1,5MBit/s | Radio Bremen |
 | rbb-online.de | 960x540 | 25 | 3MBit/s | RBB |
 | swr.de | 1280x720 | 25 | 3,5MBit/s | SWR |
-| sr-online.de | 1280x720 | 25 | 1,3MBit/s | SR |
-| tagesschau.de | 960x540 | 25 | 3MBit/s | Tagesschau24 |
+| sr-online.de | 960x540 | 25 | 1,3MBit/s | SR |
+| tagesschau.de | 1280x720 | 25 | 3MBit/s | Tagesschau24 |
 | wdr.de | 960x540 | 25 | 1,8MBit/s | WDR |
 | zdf.de | 1280x720 | 25 | 3,3MBit/s | ZDF* |
 
