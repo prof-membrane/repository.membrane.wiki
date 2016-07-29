@@ -4,6 +4,7 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 
 | Add-on name | Tracker |
 | --- | --- |
+| 3sat Mediathek | Noch kein Support |
 | ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | ARD Multicam | https://github.com/prof-membrane/plugin.video.ardmulticam/issues |
 | BR Mediathek | https://github.com/prof-membrane/plugin.video.brmediathek/issues |
