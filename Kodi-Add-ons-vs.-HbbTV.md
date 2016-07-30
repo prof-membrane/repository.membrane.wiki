@@ -29,5 +29,7 @@ Kodi hat klar das bessere Konzept. HbbTV ist in der Grundidee nicht schlecht, is
 
 ### Wo sich Kodi verbessern kann
 EPG: Das DVB-SI EPG der deutschen Sender ist technisch nicht ausgelastet, viele Features bleiben ungenutzt. Hier könnten Zusatzinformationen (Vorschaubilder, IMDB Links, Episodennummern, ...) per Add-on eingepflegt werden. Allerdings fehlt dazu noch die Unterstützung durch Kodi selbst.
+
 Kontextknopf (Red Button) zu Sendungen: Dies könnte in baldiger Zukunft Realität werden. Meine Mediatheken wurden schon für diese Art von Erweiterung konzipiert.
+
 Menüführung: Mit Krypton werden die Mediatheken unter "Add-ons" zu finden sein, nicht mehr versteckt in einem Untermenü. Ich selbst bin für Verbesserungsvorschläge in dieser Kategorie immer aufgeschlossen.
