@@ -10,7 +10,7 @@ Das HbbTV Angebot der öffentlich rechtlichen Sender bietet Zugriff auf Multimed
 - Mehr Metadaten wie z.B. Plot direkt verfügbar
 - Höhere Bildqualität der Videos (z.B. bei ZDF)
 - Automatische Auswahl der besten Videoauflösung/Bitrate
-- Ein EPG für alle Sender
+- Ein EPG für alle Sender - sogar Internetsender (z.B. Olympiastreams des ZDF) sind nahtlos eingebunden
 - Flüssige Darstellung 
 - Abspielen/Suche von vergangenen Sendungen direkt aus dem EPG (mit Add-on)
 
