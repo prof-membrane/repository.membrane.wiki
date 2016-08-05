@@ -20,7 +20,7 @@ Das HbbTV Angebot der öffentlich rechtlichen Sender bietet Zugriff auf Multimed
 - Kontextmenü (Red Button) liefert weitere Informationen zur laufenden Sendung**
 - Metadaten im HbbTV EPG**
 
-\*Als Add-on Dev ist man nicht in der Planungsphase von Features. Wir können nur auf Neuerungen reagieren, das braucht aber Zeit.
+\*Als Add-on Dev ist man nicht in der Planungsphase von Features. Wir können nur auf Neuerungen reagieren, das braucht aber Zeit. In der Regel stehen bei größeren Events sofort Add-ons zur Verfügung (siehe EM 2016 oder Olympia 2016).
 
 \*\*Das kann per Add-on realisiert werden. Ich bin gerade dabei, diverse Möglichkeiten zu ergründen.
 
