@@ -23,3 +23,17 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 | zdf.de | 1280x720 | 25 | 3,3MBit/s | ZDF* |
 
 Die maximalen Werte können sich jederzeit ändern. Wenn jemand bessere Sendungen entdeckt - egal ob bei HbbTV/App/Web/Add-on - bitte melden.
+
+## Weiterentwicklungen
+
+### Arte
+Arte hat mit "La Corsaire" schon die erste 4k Übertragung gestartet. Es gibt im Netz noch Demos als VOD (Link?).
+
+### HR
+Der HR hat eine Testausgabe der "Hessenschau" in 1050p50 8MBit/s (http://media_pm.hr.de/test/adaptiveStreaming2016/2016-08-10/default_ref-0908161714448_file-saw2odin_HD-AVCI100-25i-TFF-AR16_9-1920x1080-26m-52s-16singletracks-saw2odin-hessenschau-ganz1920x1080-50p-8000kbit.mp4). Hier könnte es in Zukunft bessere Videos geben.
+
+### NDR
+Der NDR setzt für Events Dash Streams ein. Hier diese haben eine Auflösung von 720p50 3,7MBit/s. Außerdem sind deren Mediathekinhalte auch in dieser Auflösung/Bitrate zu erreichen.
+
+### ZSF
+Das ZDF setzt bei Events nun auch auf Dash Streams (720p25 3.1 MBit/s).
