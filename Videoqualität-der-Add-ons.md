@@ -28,7 +28,7 @@ Die maximalen Werte können sich jederzeit ändern. Wenn jemand bessere Sendunge
 ## Weiterentwicklungen
 
 ### Arte
-Arte hat mit "La Corsaire" schon die erste 4k Übertragung gestartet. Es gibt im Netz noch Demos als VOD (Link?).
+Arte hat mit "La Corsaire" schon die erste 4k Übertragung gestartet. Es gibt im Netz noch Demos als VOD (http://akamai-progressive.irt.de/arte_uhd_opera_ateme/MP4/3840x2160p50_8bar_h265_high_bt709_gop100_bit7.5M_max7.5M_buf20M.mp4, http://akamai-progressive.irt.de/arte_uhd_opera_ateme/M4S/3840x2160p50_8bar_h265_main_bt709_gop100_bit14M_max14M_buf20M.mpd).
 
 ### HR
 Der HR hat eine Testausgabe der "Hessenschau" in 1050p50 8MBit/s (http://media_pm.hr.de/test/adaptiveStreaming2016/2016-08-10/default_ref-0908161714448_file-saw2odin_HD-AVCI100-25i-TFF-AR16_9-1920x1080-26m-52s-16singletracks-saw2odin-hessenschau-ganz1920x1080-50p-8000kbit.mp4). Hier könnte es in Zukunft bessere Videos geben.
@@ -36,5 +36,8 @@ Der HR hat eine Testausgabe der "Hessenschau" in 1050p50 8MBit/s (http://media_p
 ### NDR
 Der NDR setzt für Events Dash Streams ein. Hier diese haben eine Auflösung von 720p50 3,7MBit/s. Außerdem sind deren Mediathekinhalte auch in dieser Auflösung/Bitrate zu erreichen.
 
+### RBB
+Der RBB hat auch schon mit 4k und Dash experimentiert. 
+
 ### ZDF
-Das ZDF setzt bei Events nun auch auf Dash Streams (720p25 3.1 MBit/s).
+Das ZDF setzt bei Events nun auch auf Dash Streams (720p25 3.1 MBit/s). Sie betreiben auch eine VR Webseite (http://vr.zdf.de/), welche die Videos in 4k bereitstellt. Im September erscheint außerdem eine Folge "Terra X" in 4k.
