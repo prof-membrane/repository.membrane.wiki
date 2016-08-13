@@ -1,3 +1,4 @@
+## Stand der Dinge
 ### Qualitätsauswahl
 Fast alle Videos der Add-ons werden als "m3u8" Playlist ausgeliefert, die mehrere, qualitativ unterschiedliche Streams beinhaltet. In der Regel kann somit immer die beste Qualität abgerufen werden. Kodi selbst übernimmt die Auswahl des Streams, wobei man in den Netzwerkeinstellungen die maximale Bitrate festlegen kann. 
 
@@ -35,5 +36,5 @@ Der HR hat eine Testausgabe der "Hessenschau" in 1050p50 8MBit/s (http://media_p
 ### NDR
 Der NDR setzt für Events Dash Streams ein. Hier diese haben eine Auflösung von 720p50 3,7MBit/s. Außerdem sind deren Mediathekinhalte auch in dieser Auflösung/Bitrate zu erreichen.
 
-### ZSF
+### ZDF
 Das ZDF setzt bei Events nun auch auf Dash Streams (720p25 3.1 MBit/s).
