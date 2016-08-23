@@ -14,10 +14,10 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 | einsplus.de | 1280x720 | 25 | 3,5MBit/s | Einsplus |
 | gl-systemhaus.de | 960x540 | 25 | 2,7MBit/s | HR |
 | mdr.de | 1280x720 | 25 | 3,5MBit/s | MDR |
-| ndr.de | 1280x720 | 50 | 3,5MBit/s | NDR |
+| ndr.de | 1280x720 | 50 | 3,7MBit/s | NDR |
 | radiobremen.de | 960x540 | 25 | 1,5MBit/s | Radio Bremen |
 | rbb-online.de | 960x540 | 25 | 3MBit/s | RBB |
-| swr.de | 1280x720 | 25 | 3,5MBit/s | SWR |
+| swr.de | 1280x720 | 50 | 3,7MBit/s | SWR |
 | sr-online.de | 960x540 | 25 | 1,3MBit/s | SR |
 | tagesschau.de | 1280x720 | 25 | 3MBit/s | Tagesschau24 |
 | wdr.de | 960x540 | 25 | 1,8MBit/s | WDR |
