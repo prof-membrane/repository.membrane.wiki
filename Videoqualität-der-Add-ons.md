@@ -13,6 +13,7 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 | daserste.de | 960x540 | 25 | 1,8MBit/s | Das Erste |
 | einsplus.de | 1280x720 | 25 | 3,5MBit/s | Einsplus |
 | gl-systemhaus.de | 960x540 | 25 | 2,7MBit/s | HR |
+| arteconcert.gl-systemhaus.de | 1280x720 | 25 | 2,7MBit/s | Arte Concert |
 | mdr.de | 1280x720 | 25 | 3,5MBit/s | MDR |
 | ndr.de | 1280x720 | 50 | 3,7MBit/s | NDR |
 | radiobremen.de | 960x540 | 25 | 1,5MBit/s | Radio Bremen |
