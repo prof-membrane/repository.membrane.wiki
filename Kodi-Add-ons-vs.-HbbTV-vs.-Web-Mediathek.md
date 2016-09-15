@@ -17,13 +17,6 @@ Das HbbTV Angebot der öffentlich rechtlichen Sender bietet Zugriff auf Multimed
 ### Meine Einschätzung zum Thema HbbTV
 Kodi hat klar das bessere Konzept. HbbTV ist in der Grundidee nicht schlecht, ist aber bei der praktischen Ausführung noch weit hinter dem technisch Möglichen. Einige Ideen für meine Add-ons (wie VOD aus dem EPG abspielen) kamen zum Teil daher. Wenn der Stand der (deutschen) Add-on Entwickler konstant bleibt, wird Kodi diesem Format voraus bleiben.
 
-### Wo sich Kodi verbessern kann
-EPG: Das DVB-SI EPG der deutschen Sender ist technisch nicht ausgelastet, viele Features bleiben ungenutzt. Hier könnten Zusatzinformationen (Vorschaubilder, IMDB Links, Episodennummern, ...) per Add-on eingepflegt werden. Allerdings fehlt dazu noch die Unterstützung durch Kodi selbst.
-
-Kontextknopf (Red Button) zu Sendungen: Dies könnte in baldiger Zukunft Realität werden. Meine Mediatheken wurden schon für diese Art von Erweiterung konzipiert.
-
-Menüführung: Mit Krypton werden die Mediatheken unter "Add-ons" zu finden sein, nicht mehr versteckt in einem Untermenü. Ich selbst bin für Verbesserungsvorschläge in dieser Kategorie immer aufgeschlossen.
-
 # Kodi Mediathek Add-ons vs. Web Mediatheken
 
 Anders als bei den HbbTV Mediatheken ist der Unterschied zu den Web Mediatheken nicht so groß. Allerdings hat Kodi auch hier mehrere Vorteile.
@@ -31,7 +24,8 @@ Anders als bei den HbbTV Mediatheken ist der Unterschied zu den Web Mediatheken 
 ### Vorteile von Kodi Mediathek Add-ons vs Web Mediatheken
 - Einheitliche Oberfläche
 - Oberfläche ist auf Fernsehnutzung/Fernbedienung optimiert
-- Bessere Zugang zu Inhalten der Mediatheken (siehe 3sat Mediathek, Olympia, Fußball EM)
+- Kodi zeigt mehr Informationen wie den Plot direkt an (WDR Mediathek)
+- Bessere Zugang zu Inhalten der Mediatheken (siehe 3sat Mediathek, Olympia Livestreams, Fußball EM)
 - Keine Probleme mit Flash und HTML5
 - Alle Mediatheken unter einer "Quelle" (siehe Unithek)
 - Verschmelzung zwischen Onlinequellen und Live TV (siehe PVR RePlay)
@@ -46,3 +40,12 @@ Anders als bei den HbbTV Mediatheken ist der Unterschied zu den Web Mediatheken 
 \*Als Add-on Dev ist man nicht in der Planungsphase von Features. Wir können nur auf Neuerungen reagieren, das braucht aber Zeit. In der Regel stehen bei größeren Events sofort Add-ons zur Verfügung (siehe EM 2016 oder Olympia 2016).
 
 \*\*Das kann per Add-on realisiert werden. Ich bin gerade dabei, diverse Möglichkeiten zu ergründen.
+
+
+
+# Wo sich Kodi verbessern kann
+EPG: Das DVB-SI EPG der deutschen Sender ist technisch nicht ausgelastet, viele Features bleiben ungenutzt. Hier könnten Zusatzinformationen (Vorschaubilder, IMDB Links, Episodennummern, ...) per Add-on eingepflegt werden. Allerdings fehlt dazu noch die Unterstützung durch Kodi selbst.
+
+Kontextknopf (Red Button) zu Sendungen: Dies könnte in baldiger Zukunft Realität werden. Meine Mediatheken wurden schon für diese Art von Erweiterung konzipiert.
+
+Menüführung: Mit Krypton werden die Mediatheken unter "Add-ons" zu finden sein, nicht mehr versteckt in einem Untermenü. Ich selbst bin für Verbesserungsvorschläge in dieser Kategorie immer aufgeschlossen.
