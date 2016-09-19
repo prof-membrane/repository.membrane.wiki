@@ -17,9 +17,6 @@ Evntl. kommt noch der Unterpunkt "Tipps der Redaktion" hinzu.
 # Offene Baustellen bei den Add-ons
 
 Die Add-ons haben noch ein paar offene Features, bevor sie komplett sind. Dabei sind sie schon jetzt funktionstüchtig. 
-### 3sat Mediathek
-- Untertitel
-- Suche
 
 ### ARD Mediathek
 - Untertitel
@@ -28,8 +25,6 @@ Die Add-ons haben noch ein paar offene Features, bevor sie komplett sind. Dabei 
 ### BR Mediathek
 - Neue Videos
 - Meistgesehene Videos
-- Suche
-- Evntl. Metadata
 - Untertitel
 
 ### MDR Mediathek
@@ -44,7 +39,6 @@ Die Add-ons haben noch ein paar offene Features, bevor sie komplett sind. Dabei 
 - Suche
 
 ### WDR Mediathek
-- Sendungen nach Datum
 - Suche
 - Untertitel
 - Support für Videos in Gebärdensprache
