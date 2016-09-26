@@ -27,6 +27,7 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 Die maximalen Werte können sich jederzeit ändern. Wenn jemand bessere Sendungen entdeckt - egal ob bei HbbTV/App/Web/Add-on - bitte melden.
 
 ## Weiterentwicklungen
+Als kleine Vorschau gibt es das Add-on "Demos öffentlich rechtlicher Sender" von mir. Dieses beinhaltet eine Sammlung von verschiedensten Quellen der öffentlich rechtlichen Sender. Sie bieten einen Ausblick darauf, wie zukünftige Mediathekinhalte aussehen könnten. Darunter befinden sich Dash Streams vom BR und RBB mit wesentlich besserer Qualität, sowie drei 4k/UHD Filme.
 
 ### Arte
 Arte hat mit "La Corsaire" schon die erste 4k Übertragung gestartet. Es gibt im Netz noch Demos als VOD (http://akamai-progressive.irt.de/arte_uhd_opera_ateme/MP4/3840x2160p50_8bar_h265_high_bt709_gop100_bit7.5M_max7.5M_buf20M.mp4, http://akamai-progressive.irt.de/arte_uhd_opera_ateme/M4S/3840x2160p50_8bar_h265_main_bt709_gop100_bit14M_max14M_buf20M.mpd).
@@ -38,7 +39,7 @@ Der HR hat eine Testausgabe der "Hessenschau" in 1050p50 8MBit/s (http://media_p
 Der NDR setzt für Events Dash Streams ein. Hier diese haben eine Auflösung von 720p50 3,7MBit/s. Außerdem sind deren Mediathekinhalte auch in dieser Auflösung/Bitrate zu erreichen.
 
 ### RBB
-Der RBB hat auch schon mit 4k und Dash experimentiert. 
+Der RBB hat auch schon mit 4k und Dash experimentiert. Hier gibt es eine Teeny Soap und einen experimentellen Livestream.
 
 ### ZDF
-Das ZDF setzt bei Events nun auch auf Dash Streams (720p25 3.1 MBit/s). Sie betreiben auch eine VR Webseite (http://vr.zdf.de/), welche die Videos in 4k bereitstellt. Im September erscheint außerdem eine Folge "Terra X" in 4k.
+Das ZDF setzt bei Events nun auch auf Dash Streams (720p25 3.1 MBit/s). Sie betreiben auch eine VR Webseite (http://vr.zdf.de/), welche die Videos in 4k bereitstellt. Außerdem bieten sie eine Folge "Terra X" in 4k an.
