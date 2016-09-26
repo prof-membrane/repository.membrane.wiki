@@ -4,11 +4,13 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 
 | Mediatheken | Tracker |
 | --- | --- |
-| 3sat Mediathek | Noch kein Support |
+| 3sat Mediathek | https://github.com/prof-membrane/plugin.video.3satmediathek/issues |
 | ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | Arte Mediathek | Noch kein Support |
 | BR Mediathek | https://github.com/prof-membrane/plugin.video.brmediathek/issues |
-| SWR Mediathek | Noch kein Support |
+| MDR Mediathek | Noch kein Support |
+| Phoenix Mediathek | https://github.com/prof-membrane/plugin.video.phoenixmediathek/issues |
+| SWR Mediathek | https://github.com/prof-membrane/plugin.video.swrmediathek/issues |
 | WDR Mediathek | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
 | ZDF Mediathek | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
 
@@ -24,4 +26,4 @@ Veraltete Add-ons (kein Support):
 - Olympia Livestreams
 - ZDF MyView
 
-Gebt bitte eine detailierte Fehlerbeschreibung mit vollständiger kodi.log. Nehmt außerdem den passenden Tag ("bug", "feature request"). Ich kann euch sonst nicht helfen und werde den Beitrag sperren.
+Gebt bitte eine detailierte Fehlerbeschreibung mit vollständiger kodi.log. Ich kann euch sonst nicht helfen und werde den Beitrag sperren.
