@@ -16,14 +16,14 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 
 | Weitere Add-ons | Tracker |
 | --- | --- |
-| PVR RePlay | https://github.com/prof-membrane/plugin.context.replay/issues |
-| Servus Hockey Night | https://github.com/prof-membrane/plugin.video.servushockeynight/issues |
-| Unithek | https://github.com/prof-membrane/plugin.video.unithek/issues |
+| PVR RePlay | Noch kein Support |
+| Unithek | Noch kein Support |
 
 
 Veraltete Add-ons (kein Support):
 - ARD Multicam
 - Olympia Livestreams
+- Servus Hockey Night
 - ZDF MyView
 
 Gebt bitte eine detailierte Fehlerbeschreibung mit vollständiger kodi.log. Ich kann euch sonst nicht helfen und werde den Beitrag sperren.
