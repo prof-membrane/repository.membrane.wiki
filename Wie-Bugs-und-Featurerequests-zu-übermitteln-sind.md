@@ -8,6 +8,7 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 | ARD Mediathek | https://github.com/prof-membrane/plugin.video.ardmediathek_de/issues |
 | Arte Mediathek | Noch kein Support |
 | BR Mediathek | https://github.com/prof-membrane/plugin.video.brmediathek/issues |
+| Das Erste Mediathek | Noch kein Support |
 | MDR Mediathek | Noch kein Support |
 | Phoenix Mediathek | https://github.com/prof-membrane/plugin.video.phoenixmediathek/issues |
 | SWR Mediathek | https://github.com/prof-membrane/plugin.video.swrmediathek/issues |
@@ -17,6 +18,7 @@ Geht zu dem Tracker des Add-ons, um einen Bug zu melden.
 | Weitere Add-ons | Tracker |
 | --- | --- |
 | PVR RePlay | Noch kein Support |
+| NHL Videocenter | Noch kein Support |
 | Unithek | Noch kein Support |
 
 
