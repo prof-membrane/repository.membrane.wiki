@@ -47,9 +47,11 @@
 ## Sonstige Add-ons
 | Add-on | Tracker |
 | --- | --- |
-| PVR RePlay | Noch kein Support |
 | NHL Videocenter | Noch kein Support |
+| PVR RePlay | Noch kein Support |
+| Sportschau | Noch kein Support |
 | Unithek | Noch kein Support |
+| WDR Rockpalast | Noch kein Support |
 
 ##Veraltete Add-ons (kein Support)
 - ARD Multicam
