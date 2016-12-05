@@ -1,3 +1,9 @@
+# Unterstützte Systeme
+
+Durch die Vielfalt aller möglichen Kombinationen von Kodi/OS kann ich nur ein paar Systeme unterstützen. In jedem Fall setze ich vorraus, dass die neuste Version von Kodi installiert ist (derzeit 16.1).
+
+Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec. Andere Variationen wie Android fallen dabei raus. 
+
 # Ticketerstellung
 
 ## Bevor ein neues Ticket eröffnet wird
@@ -37,9 +43,10 @@
 | Arte | Noch nicht vorhanden |
 | BR | https://github.com/prof-membrane/plugin.video.brmediathek/issues |
 | Das Erste | Noch kein Support |
-| Funk | Noch kein Support |
+| Funk | https://github.com/prof-membrane/plugin.video.funkmediathek/issues |
 | MDR | Noch kein Support |
 | Phoenix | https://github.com/prof-membrane/plugin.video.phoenixmediathek/issues |
+| SR | Noch kein Support |
 | SWR | https://github.com/prof-membrane/plugin.video.swrmediathek/issues |
 | WDR | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
 | ZDF | https://github.com/prof-membrane/plugin.video.zdf_de_lite/issues |
@@ -49,9 +56,9 @@
 | --- | --- |
 | NHL Videocenter | Noch kein Support |
 | PVR RePlay | Noch kein Support |
-| Sportschau | Noch kein Support |
+| Sportschau | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
 | Unithek | Noch kein Support |
-| WDR Rockpalast | Noch kein Support |
+| WDR Rockpalast | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
 
 ##Veraltete Add-ons (kein Support)
 - ARD Multicam
