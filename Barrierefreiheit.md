@@ -7,8 +7,11 @@ Dieses Format wird von Kodi direkt unterstützt. Alle anderen Arten werden in di
 
 Diese Untertielart wird von den öffentlich rechtlichen Sendern ohne Farbinformationen ausgeliefert.
 
-###(WEB-) VTT
-VTT ist eine Variante von SRT. Trotzdem muss es zu SRT umgewandelt werden, damit Kodo diese Form versteht. Das Format kann Farbinformationen liefern.
+###VTT
+VTT ist eine Variante von SRT. Trotzdem muss es zu SRT umgewandelt werden, damit Kodi diese Form versteht. Das Format kann Farbinformationen liefern.
+
+###WEBVTT
+Fast wie VTT, allerdings mit kleineren Unterschieden.
 
 ###TTML
 TTML ist ein XML basiertes Format. Die Umwandlung ist etwas komplexer und könnte zu Fehlern führen (ich nehme gerne Bugreports entgegen). Auch hier gibt es Farbinformationen.
@@ -30,7 +33,7 @@ Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eig
 | SR | - | n.V. |
 | SWR | &#10003; | TTML* |
 | WDR | &#10003; | TTML* |
-| ZDF | &#10003; | TTML*,VTT |
+| ZDF | &#10003; | TTML*,WEBVTT |
 
 *unsterstützt farbige Markierungen der Untertitel
 
