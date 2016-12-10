@@ -1,0 +1,36 @@
+#Untertitel
+Durch mein Mini Framework libMediathek ist es nun sehr einfach, Untertitel in den Add-ons zu unterstützen. Momentan kann man so SRT und TTML Untertitel abspielen, (Web-) VTT wird noch folgen.
+
+##Untertitelarten
+###SRT
+Dieses Format wird von Kodi direkt unterstützt. Alle anderen Arten werden in dieses Fortmat umgewandelt, damit Kodi die Untertitel anzeigen kann.
+
+Diese Untertielart wird von den öffentlich rechtlichen Sendern ohne Farbinformationen ausgeliefert.
+
+###(WEB-) VTT
+VTT ist eine Variante von SRT. Trotzdem muss es zu SRT umgewandelt werden, damit Kodo diese Form versteht. Das Format kann Farbinformationen liefern.
+
+###TTML
+TTML ist ein XML basiertes Format. Die Umwandlung ist etwas komplexer und könnte zu fehlern führen (ich nehme gerne Bugreports entgegen). Auch hier gibt es Farbinformationen.
+
+###JSON
+Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eigentlich für HbbTV gedacht ist. Die Konvertierung zu SRT ist wesetnlich robuster. Leider werden nicht alle Untertitel in diesem Format ausgeliefert.
+
+
+##Bereits unterstützte Mediatheken
+| Mediathek | Status | Untertitelart |
+| --- | --- | --- | --- |
+| 3sat | - | n.V. |
+| ARD | im Bau | JSON,TTML |
+| BR | &#10003; | TTML |
+| Das Erste | nur SRT | SRT,VTT |
+| Funk | &#10003; | SRT |
+| MDR | &#10003; | TTML |
+| Phoenix | - | n.V. |
+| SR | - | n.V. |
+| SWR | &#10003; | TTML |
+| WDR | &#10003; | TTML |
+| ZDF | &#10003; | TTML |
+
+#Videos für Seh- und Hörbehinderte
+Die Mediatheken bieten teilweise Videos für Seh-/Hörbehinderte an. In zukünftigen Add-ons werden diese Videos nur angezeigt werden, wenn die entsprechende Add-on Einstellung gesetzt wurde. Diese Videos werden außerdem entsprechend markiert werden.
