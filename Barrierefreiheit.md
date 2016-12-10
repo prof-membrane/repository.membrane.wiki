@@ -11,10 +11,10 @@ Diese Untertielart wird von den öffentlich rechtlichen Sendern ohne Farbinforma
 VTT ist eine Variante von SRT. Trotzdem muss es zu SRT umgewandelt werden, damit Kodo diese Form versteht. Das Format kann Farbinformationen liefern.
 
 ###TTML
-TTML ist ein XML basiertes Format. Die Umwandlung ist etwas komplexer und könnte zu fehlern führen (ich nehme gerne Bugreports entgegen). Auch hier gibt es Farbinformationen.
+TTML ist ein XML basiertes Format. Die Umwandlung ist etwas komplexer und könnte zu Fehlern führen (ich nehme gerne Bugreports entgegen). Auch hier gibt es Farbinformationen.
 
 ###JSON
-Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eigentlich für HbbTV gedacht ist. Die Konvertierung zu SRT ist wesetnlich robuster. Leider werden nicht alle Untertitel in diesem Format ausgeliefert.
+Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eigentlich für HbbTV gedacht ist. Die Konvertierung zu SRT ist wesentlich robuster. Leider werden nicht alle Untertitel in diesem Format ausgeliefert.
 
 
 ##Bereits unterstützte Mediatheken
