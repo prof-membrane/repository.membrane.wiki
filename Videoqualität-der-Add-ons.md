@@ -5,7 +5,7 @@ Fast alle Videos der Add-ons werden als "m3u8" Playlist ausgeliefert, die mehrer
 Die Add-ons sind dadurch auf neue Streams mit höheren Bitraten (wie z.B. bei 4k/UHD) vorbereitet.
 
 ### Maximale Videoqualität einzelner Hoster
-Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, die alle unterschiedliche Streams ausliefern. Diese Tabelle beschreibt die maximal möglichen Auflösungen. Insbesondere ältere Sendungen können auch niedriger aufgelöst sein.
+Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, die alle unterschiedliche Streams ausliefern. Die Mediatheken nutzen dabei unterschiedliche Quellen. Die "Das Erste" Mediathek nimmt auch Videos von NDR und SWR, die ARD Mediathek hat keinen eigenen Hoster. Die Tabelle beschreibt die maximal möglichen Auflösungen. Insbesondere ältere Sendungen können auch niedriger aufgelöst sein.
 
 | Hoster | Auflösung | Framerate | Bitrate | Sender |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 | sr-online.de | 960x540 | 25 | 1,3MBit/s | SR |
 | tagesschau.de | 1280x720 | 25 | 3MBit/s | Tagesschau24 |
 | wdr.de | 960x540 | 25 | 1,8MBit/s | WDR |
-| zdf.de | 1280x720 | 25 | 3,3MBit/s | ZDF* |
+| zdf.de | 1280x720 | 25 | 3,3MBit/s | ZDF*, 3sat |
 
 Die maximalen Werte können sich jederzeit ändern. Wenn jemand bessere Sendungen entdeckt - egal ob bei HbbTV/App/Web/Add-on - bitte melden.
 
