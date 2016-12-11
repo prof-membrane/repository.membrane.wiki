@@ -2,7 +2,7 @@
 
 Durch die Vielfalt aller möglichen Kombinationen von Kodi/OS kann ich nur ein paar Systeme unterstützen. In jedem Fall setze ich vorraus, dass die neuste Version von Kodi installiert ist (derzeit 16.1).
 
-Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec. Andere Variationen wie Android fallen dabei raus. 
+Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec. Andere Variationen wie Android fallen dabei raus. Falls Ihr also einen Fehler auf einen nicht unterstützen System findet, wiederholt den Test einfach auf euren PC.
 
 # Ticketerstellung
 
@@ -26,7 +26,7 @@ Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi 
 
 - Detailierte Fehlerbeschreibung.
 - Pfad zur nicht funktionierenden Stelle (z.B. Neu->Nächste Seite->Erstes Video).
-- Die KOMPLETTE kodi.log per pastebin o.Ä.. Ausschnitte werden nicht akzeptiert.
+- Die KOMPLETTE kodi.log per pastebin o.Ä.. Ausschnitte werden nicht akzeptiert. Dabei muss die Debug Funktion von Kodi aktiviert sein.
 
 ## Wofür der Tracker nicht da ist
 - Requests für neue Add-ons ("Kannst du dieses Add-on machen?").
