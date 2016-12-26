@@ -35,7 +35,7 @@ Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eig
 | WDR | &#10003; | TTML* |
 | ZDF | &#10003; | TTML*,WEBVTT |
 
-*unsterstützt farbige Markierungen der Untertitel
+*unterstützt farbige Markierungen der Untertitel
 
 #Videos für Seh- und Hörbehinderte
 Die Mediatheken bieten teilweise Videos für Seh-/Hörbehinderte an. In zukünftigen Add-ons werden diese Videos nur angezeigt werden, wenn die entsprechende Add-on Einstellung gesetzt wurde. Diese Videos werden außerdem entsprechend markiert werden.
