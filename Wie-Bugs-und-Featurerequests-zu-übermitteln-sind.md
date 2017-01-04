@@ -45,6 +45,7 @@ Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi 
 | Das Erste | Noch kein Support |
 | Funk | https://github.com/prof-membrane/plugin.video.funkmediathek/issues |
 | MDR | Noch kein Support |
+| NDR | Noch kein Support |
 | Phoenix | https://github.com/prof-membrane/plugin.video.phoenixmediathek/issues |
 | SR | Noch kein Support |
 | SWR | https://github.com/prof-membrane/plugin.video.swrmediathek/issues |
