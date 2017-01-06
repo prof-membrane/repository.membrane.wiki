@@ -1,5 +1,5 @@
 #Untertitel
-Durch mein Mini Framework libMediathek ist es nun sehr einfach, Untertitel in den Add-ons zu unterstützen. Momentan kann man so SRT und TTML Untertitel abspielen, (Web-) VTT wird noch folgen.
+Durch mein Mini-Framework libMediathek ist es nun sehr einfach, Untertitel in den Add-ons zu unterstützen. Momentan kann man so SRT, TTML und WEBVTT Untertitel abspielen, VTT wird noch folgen.
 
 ##Untertitelarten
 ###SRT
@@ -26,9 +26,10 @@ Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eig
 | 3sat | - | n.V. |
 | ARD | im Bau | JSON,TTML* |
 | BR | &#10003; | TTML* |
-| Das Erste | nur SRT | SRT,VTT* |
+| Das Erste | &#10003; | SRT,VTT* |
 | Funk | &#10003; | SRT |
 | MDR | &#10003; | TTML* |
+| MDR | im Bau | TTML* |
 | Phoenix | - | n.V. |
 | SR | - | n.V. |
 | SWR | &#10003; | TTML* |
