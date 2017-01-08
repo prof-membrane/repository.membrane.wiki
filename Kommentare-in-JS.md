@@ -2,6 +2,7 @@ Hier sind die einige "witzige" Kommentare, entnommen aus verschiedenen Scripten.
 
 #NDR
 Aus http://www.ndr.de/resources/js/scripts.js:
+
 	/* provisorische Loesung fuer Audio-Teaser ohne Bild in Slidern. Wenn kein Bild, mal ich mir halt selber eins. */
 	
 	/* schmutziges provisorium zur Kennzeichnung der Live-Sendung. */
