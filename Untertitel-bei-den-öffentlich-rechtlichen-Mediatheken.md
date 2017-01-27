@@ -1,3 +1,0 @@
-Im Moment besteht nur bei dem ZDF Mediathek Add-on die Möglichkeit, Untertitel anzeigen zu lassen. Dazu muss die Option in der Add-on Einstellung aktiviert werden. Falls ein Untertitel bei einem Video vorhanden ist, wird dies im Plot angezeigt.
-
-Untertitel für die ARD und SWR Mediathek Add-ons werden noch folgen. Die 3sat Mediathek unterstützt keine Untertitel. Die Unithek wird auf Grund des Aufbaus keinen Support für Untertitel haben.
