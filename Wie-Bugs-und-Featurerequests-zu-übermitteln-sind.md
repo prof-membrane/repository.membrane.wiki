@@ -1,8 +1,8 @@
 # Unterstützte Systeme
 
-Durch die Vielfalt aller möglichen Kombinationen von Kodi/OS kann ich nur ein paar Systeme unterstützen. In jedem Fall setze ich vorraus, dass die neuste Version von Kodi installiert ist (derzeit 16.1).
+Durch die Vielfalt aller möglichen Kombinationen von Kodi/OS kann ich nur ein paar Systeme unterstützen. In jedem Fall setze ich vorraus, dass die neuste Version von Kodi installiert ist.
 
-Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec. Andere Variationen wie Android fallen dabei raus. Falls Ihr also einen Fehler auf einen nicht unterstützen System findet, wiederholt den Test einfach auf euren PC.
+Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec (x86, x64, ARM [RPi]). Andere Variationen wie Android fallen dabei raus. Falls Ihr also einen Fehler auf einen nicht unterstützen System findet, wiederholt den Test einfach auf euren PC.
 
 # Ticketerstellung
 
