@@ -65,3 +65,15 @@ Teilweise stimmen die Datensätze von z.B. HbbTV und Webseite nicht überein. Di
 
 ## Größerer Funktionsumfang
 Im Vergleich zu den offiziellen Ausgaben der Quellen (App, Webseite, HbbTV) können die Add-ons durchaus mehr anzeigen. Vorallem mit dem 3sat Add-on können durch ein verstecktes XML Interface Sendungen nach "Meistgesehen" oder "Datum" sortiert werden. Add-ons wie WDR- oder Funk Mediathek zeigen auch den Plot an. Das ZDF Add-on wäre ohne ein verstecktes JSON Interface in dieser Form nicht möglich gewesen.
+
+# Fehlerhafte Datensätze
+## Generelle Probleme
+Die Einträge in den Mediatheken unterscheiden sich teilweise sehr stark in ihrer Qualität. Oft fehlen Plot und ordentliche Vorschaubilder. Manchmal wird der Sendungsname seperat aufgeführt, oft ist er aber auch direkt im Titel enthalten. Diese Inkonsistenz (teilweise in einer Sendereihe) macht eine einheitliche Präsentation schwierig.
+
+## Beispiele
+### ARD Mediathek
+Gerade die ARD Mediathek ist ein gutes Beispiel. Sendungsinhalte werden aus über zehn verschiedenen Mediatheken importiert. Dieser Prozess ist fehlerhaft und mit einer Zeitverzögerung verknüpft. Dies äußert sich z.B. bei dem Veröffentlichungsdatum: http://www.ardmediathek.de/tv/Neueste-Videos/mehr?documentId=41269152.
+
+Im Gegensatz zu den einzelnen Mediatheken ist der Datensatz absolut unvollständig.
+
+Die Unithek nutzt daher die ARD Mediathek nur als Quelle für "Meistgesehene Videos" und für die Sender ONE, tagesschau24, RB und RBB. 
