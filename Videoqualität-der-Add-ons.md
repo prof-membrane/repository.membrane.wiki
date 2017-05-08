@@ -10,8 +10,8 @@ Bei den öffentlich rechtlichen Sendern gibt es ca. 15 unterschiedliche Hoster, 
 | Hoster | Auflösung | Framerate | Bitrate | Sender |
 | --- | --- | --- | --- | --- |
 | br.de | 1280x720 | 25 | 3,5MBit/s | BR, ARD Alpha |
-| daserste.de | 960x540 | 25 | 1,8MBit/s | Das Erste |
-| einsplus.de | 1280x720 | 25 | 3,5MBit/s | Einsplus |
+| daserste.de | 1280x720 | 25 | 3,5MBit/s | Das Erste |
+| einsplus.de | 1280x720 | 25 | 3,5MBit/s | ONE |
 | gl-systemhaus.de | 960x540 | 25 | 2,7MBit/s | HR |
 | arteconcert.gl-systemhaus.de | 1280x720 | 25 | 2,7MBit/s | Arte Concert |
 | mdr.de | 1280x720 | 25 | 3,5MBit/s | MDR |
