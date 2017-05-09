@@ -2,7 +2,7 @@
 
 Durch die Vielfalt aller möglichen Kombinationen von Kodi/OS kann ich nur ein paar Systeme unterstützen. In jedem Fall setze ich vorraus, dass die neuste Version von Kodi installiert ist.
 
-Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec (x86, x64, ARM [RPi]). Andere Variationen wie Android fallen dabei raus. Falls Ihr also einen Fehler auf einen nicht unterstützen System findet, wiederholt den Test einfach auf euren PC.
+Unterstützte Betriebssysteme sind Windows (7, 8, 10), Linux (x86) mit Team Kodi ppa und LibreElec (x86, x64, ARM [RPi]). Die LibreElec Installation muss aktuell sein, nicht offizielle Builds kann ich nicht unterstützen. Andere Variationen wie Android fallen dabei raus. Falls Ihr also einen Fehler auf einen nicht unterstützten System findet, wiederholt den Test einfach auf euren PC.
 
 # Ticketerstellung
 
@@ -35,7 +35,7 @@ Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi 
 
 # Tracker der Add-ons
 
-##Mediatheken
+## Mediatheken
 | Add-on | Tracker |
 | --- | --- |
 | 3sat | https://github.com/prof-membrane/plugin.video.3satmediathek/issues |
@@ -61,7 +61,7 @@ Unterstützte Betriebssystem sind Windows (7, 8, 10), Linux (x86) mit Team Kodi 
 | Unithek | Noch kein Support |
 | WDR Rockpalast | https://github.com/prof-membrane/plugin.video.wdrmediathek/issues |
 
-##Veraltete Add-ons (kein Support)
+## Veraltete Add-ons (kein Support)
 - ARD Multicam
 - Olympia Livestreams
 - Servus Hockey Night
