@@ -28,13 +28,13 @@ Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eig
 | BR | &#10003; | TTML* |
 | Das Erste | &#10003; | SRT,VTT* |
 | Funk | &#10003; | SRT |
-| HR | im Bau | TTML* |
+| HR | &#10003; | TTML* |
 | MDR | &#10003; | TTML* |
-| NDR | im Bau | TTML* |
+| NDR | &#10003; | TTML* |
 | Phoenix | - | n.V. |
 | SR | - | n.V. |
 | SWR | &#10003; | TTML* |
-| WDR | &#10003; | TTML* |
+| WDR | &#10003; | TTML*,VTT,SRT |
 | ZDF | &#10003; | TTML*,WEBVTT |
 
 *unterstützt farbige Markierungen der Untertitel
