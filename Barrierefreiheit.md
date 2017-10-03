@@ -24,7 +24,7 @@ Die ARD Mediathek bietet die Untertitel in einem eigenen JSON Format an, was eig
 | Mediathek | Status | Untertitelart |
 | --- | --- | --- |
 | 3sat | - | n.V. |
-| ARD | im Bau | JSON,TTML* |
+| ARD | &#10003; | JSON,TTML* |
 | BR | &#10003; | TTML* |
 | Das Erste | &#10003; | SRT,VTT* |
 | Funk | &#10003; | SRT |
