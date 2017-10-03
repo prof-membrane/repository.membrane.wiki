@@ -60,7 +60,7 @@ mediathekxmlservice - Framework zur Kommunikation mit xmlservice Interfaces
 - libMediathek
 - mediathekxmlservice
 
-##Sonstige Add-ons
+## Sonstige Add-ons
 
 ### PVR Replay 
 - lib3sat
