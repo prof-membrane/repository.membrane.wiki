@@ -77,3 +77,5 @@ Gerade die ARD Mediathek ist ein gutes Beispiel. Sendungsinhalte werden aus übe
 Im Gegensatz zu den einzelnen Mediatheken ist der Datensatz absolut unvollständig.
 
 Die Unithek nutzt daher die ARD Mediathek nur als Quelle für "Meistgesehene Videos" und für die Sender ONE, tagesschau24, RB und RBB. 
+
+Die Videoqualität ist teilweise niedriger als in den urspünglichen Mediatheken. Dies äußert sich unter anderem bei Videos von Das Erste, NDR und DW.
