@@ -2,7 +2,7 @@ In meinen Add-ons habe ich so viel wie möglich ausgelagert. So teilen sich Add-
 
 # Übersicht der einzelnen Module
 
-##Scripte
+## Scripte
 
 lib3sat - Scraper für das Backend der 3sat Mediathek
 
@@ -16,15 +16,15 @@ libWdr - Scraper für www1.wdr.de/mediathek/video
 
 libZdf - Scraper für das Backend der ZDF Mediathek
 
-##Sonstige Utilities
+## Sonstige Utilities
 
 libMediathek - Framework, was sich um die Verzeichnisauflistung bei Kodi kümmert
 
 mediathekxmlservice - Framework zur Kommunikation mit xmlservice Interfaces
 
-#Add-ons und deren Abhängigkeiten
-##Mediatheken
-###3sat Mediathek 
+# Add-ons und deren Abhängigkeiten
+## Mediatheken
+### 3sat Mediathek 
 - lib3sat
 - libMediathek
 - mediathekxmlservice
@@ -33,15 +33,15 @@ mediathekxmlservice - Framework zur Kommunikation mit xmlservice Interfaces
 - libArd
 - libMediathek
 
-###BR Mediathek
+### BR Mediathek
 - libBr
 - libMediathek
 
-###SWR Mediathek
+### SWR Mediathek
 - libSwr
 - libMediathek
 
-###Unithek
+### Unithek
 - lib3sat
 - libArd
 - libBr
@@ -51,18 +51,18 @@ mediathekxmlservice - Framework zur Kommunikation mit xmlservice Interfaces
 - libMediathek
 - mediathekxmlservice
 
-###WDR Mediathek
+### WDR Mediathek
 - libWdr
 - libMediathek
 
-###ZDF Mediathek
+### ZDF Mediathek
 - libZdf
 - libMediathek
 - mediathekxmlservice
 
 ##Sonstige Add-ons
 
-###PVR Replay 
+### PVR Replay 
 - lib3sat
 - libArd
 - libBr
@@ -71,11 +71,11 @@ mediathekxmlservice - Framework zur Kommunikation mit xmlservice Interfaces
 - libZdf
 - libMediathek
 
-###ARD Multicam
+### ARD Multicam
 - libMediathek
 
-###Olympia Livestreams (nicht mehr aktuell)
+### Olympia Livestreams (nicht mehr aktuell)
 - libMediathek
 
-###ZDF MyView
+### ZDF MyView
 - libMediathek
